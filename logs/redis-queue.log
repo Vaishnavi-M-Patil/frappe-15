@@ -1,0 +1,201 @@
+18931:C 06 Apr 2026 15:00:06.948 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+18931:C 06 Apr 2026 15:00:06.948 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=18931, just started
+18931:C 06 Apr 2026 15:00:06.948 # Configuration loaded
+18931:M 06 Apr 2026 15:00:06.948 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+18931:M 06 Apr 2026 15:00:06.949 * Running mode=standalone, port=11006.
+18931:M 06 Apr 2026 15:00:06.949 # Server initialized
+18931:M 06 Apr 2026 15:00:06.949 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+18931:M 06 Apr 2026 15:00:06.949 * Ready to accept connections
+18931:signal-handler (1775467815) Received SIGTERM scheduling shutdown...
+18931:M 06 Apr 2026 15:00:15.680 # User requested shutdown...
+18931:M 06 Apr 2026 15:00:15.680 * Removing the pid file.
+18931:M 06 Apr 2026 15:00:15.680 # Redis is now ready to exit, bye bye...
+19059:C 06 Apr 2026 15:00:18.610 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+19059:C 06 Apr 2026 15:00:18.610 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=19059, just started
+19059:C 06 Apr 2026 15:00:18.610 # Configuration loaded
+19059:M 06 Apr 2026 15:00:18.610 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+19059:M 06 Apr 2026 15:00:18.611 * Running mode=standalone, port=11006.
+19059:M 06 Apr 2026 15:00:18.611 # Server initialized
+19059:M 06 Apr 2026 15:00:18.612 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+19059:M 06 Apr 2026 15:00:18.612 * Ready to accept connections
+19059:signal-handler (1775467826) Received SIGTERM scheduling shutdown...
+19059:M 06 Apr 2026 15:00:26.839 # User requested shutdown...
+19059:M 06 Apr 2026 15:00:26.839 * Removing the pid file.
+19059:M 06 Apr 2026 15:00:26.839 # Redis is now ready to exit, bye bye...
+19215:C 06 Apr 2026 15:00:28.447 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+19215:C 06 Apr 2026 15:00:28.447 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=19215, just started
+19215:C 06 Apr 2026 15:00:28.447 # Configuration loaded
+19215:M 06 Apr 2026 15:00:28.448 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+19215:M 06 Apr 2026 15:00:28.449 * Running mode=standalone, port=11006.
+19215:M 06 Apr 2026 15:00:28.449 # Server initialized
+19215:M 06 Apr 2026 15:00:28.449 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+19215:M 06 Apr 2026 15:00:28.449 * Ready to accept connections
+19215:signal-handler (1775468155) Received SIGTERM scheduling shutdown...
+19215:M 06 Apr 2026 15:05:55.183 # User requested shutdown...
+19215:M 06 Apr 2026 15:05:55.183 * Removing the pid file.
+19215:M 06 Apr 2026 15:05:55.183 # Redis is now ready to exit, bye bye...
+19563:C 06 Apr 2026 15:05:58.049 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+19563:C 06 Apr 2026 15:05:58.049 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=19563, just started
+19563:C 06 Apr 2026 15:05:58.049 # Configuration loaded
+19563:M 06 Apr 2026 15:05:58.050 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+19563:M 06 Apr 2026 15:05:58.051 * Running mode=standalone, port=11006.
+19563:M 06 Apr 2026 15:05:58.051 # Server initialized
+19563:M 06 Apr 2026 15:05:58.051 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+19563:M 06 Apr 2026 15:05:58.055 * Ready to accept connections
+19563:signal-handler (1775468164) Received SIGTERM scheduling shutdown...
+19563:M 06 Apr 2026 15:06:04.081 # User requested shutdown...
+19563:M 06 Apr 2026 15:06:04.081 * Removing the pid file.
+19563:M 06 Apr 2026 15:06:04.082 # Redis is now ready to exit, bye bye...
+19720:C 06 Apr 2026 15:06:05.688 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+19720:C 06 Apr 2026 15:06:05.688 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=19720, just started
+19720:C 06 Apr 2026 15:06:05.688 # Configuration loaded
+19720:M 06 Apr 2026 15:06:05.689 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+19720:M 06 Apr 2026 15:06:05.690 * Running mode=standalone, port=11006.
+19720:M 06 Apr 2026 15:06:05.690 # Server initialized
+19720:M 06 Apr 2026 15:06:05.690 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+19720:M 06 Apr 2026 15:06:05.690 * Ready to accept connections
+19720:signal-handler (1775468683) Received SIGTERM scheduling shutdown...
+19720:M 06 Apr 2026 15:14:43.658 # User requested shutdown...
+19720:M 06 Apr 2026 15:14:43.658 * Removing the pid file.
+19720:M 06 Apr 2026 15:14:43.665 # Redis is now ready to exit, bye bye...
+20410:C 06 Apr 2026 15:14:45.581 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+20410:C 06 Apr 2026 15:14:45.582 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=20410, just started
+20410:C 06 Apr 2026 15:14:45.582 # Configuration loaded
+20410:M 06 Apr 2026 15:14:45.582 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+20410:M 06 Apr 2026 15:14:45.584 * Running mode=standalone, port=11006.
+20410:M 06 Apr 2026 15:14:45.584 # Server initialized
+20410:M 06 Apr 2026 15:14:45.584 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+20410:M 06 Apr 2026 15:14:45.584 * Ready to accept connections
+20410:signal-handler (1775469662) Received SIGTERM scheduling shutdown...
+20410:M 06 Apr 2026 15:31:02.994 # User requested shutdown...
+20410:M 06 Apr 2026 15:31:02.994 * Removing the pid file.
+20410:M 06 Apr 2026 15:31:02.995 # Redis is now ready to exit, bye bye...
+22246:C 06 Apr 2026 15:31:04.919 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+22246:C 06 Apr 2026 15:31:04.919 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=22246, just started
+22246:C 06 Apr 2026 15:31:04.919 # Configuration loaded
+22246:M 06 Apr 2026 15:31:04.920 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+22246:M 06 Apr 2026 15:31:04.920 * Running mode=standalone, port=11006.
+22246:M 06 Apr 2026 15:31:04.920 # Server initialized
+22246:M 06 Apr 2026 15:31:04.920 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+22246:M 06 Apr 2026 15:31:04.921 * Ready to accept connections
+22246:signal-handler (1775469974) Received SIGTERM scheduling shutdown...
+22246:M 06 Apr 2026 15:36:14.814 # User requested shutdown...
+22246:M 06 Apr 2026 15:36:14.814 * Removing the pid file.
+22246:M 06 Apr 2026 15:36:14.814 # Redis is now ready to exit, bye bye...
+22664:C 06 Apr 2026 15:36:16.635 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+22664:C 06 Apr 2026 15:36:16.636 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=22664, just started
+22664:C 06 Apr 2026 15:36:16.636 # Configuration loaded
+22664:M 06 Apr 2026 15:36:16.636 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+22664:M 06 Apr 2026 15:36:16.637 * Running mode=standalone, port=11006.
+22664:M 06 Apr 2026 15:36:16.637 # Server initialized
+22664:M 06 Apr 2026 15:36:16.637 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+22664:M 06 Apr 2026 15:36:16.639 * Ready to accept connections
+22664:signal-handler (1775470273) Received SIGTERM scheduling shutdown...
+22664:M 06 Apr 2026 15:41:13.833 # User requested shutdown...
+22664:M 06 Apr 2026 15:41:13.833 * Removing the pid file.
+22664:M 06 Apr 2026 15:41:13.833 # Redis is now ready to exit, bye bye...
+22902:C 06 Apr 2026 15:41:15.354 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+22902:C 06 Apr 2026 15:41:15.354 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=22902, just started
+22902:C 06 Apr 2026 15:41:15.354 # Configuration loaded
+22902:M 06 Apr 2026 15:41:15.354 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+22902:M 06 Apr 2026 15:41:15.355 * Running mode=standalone, port=11006.
+22902:M 06 Apr 2026 15:41:15.355 # Server initialized
+22902:M 06 Apr 2026 15:41:15.355 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+22902:M 06 Apr 2026 15:41:15.358 * Ready to accept connections
+22902:signal-handler (1775478315) Received SIGTERM scheduling shutdown...
+22902:M 06 Apr 2026 17:55:15.293 # User requested shutdown...
+22902:M 06 Apr 2026 17:55:15.293 * Removing the pid file.
+22902:M 06 Apr 2026 17:55:15.294 # Redis is now ready to exit, bye bye...
+1164:C 06 Apr 2026 17:56:26.697 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1164:C 06 Apr 2026 17:56:26.698 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1164, just started
+1164:C 06 Apr 2026 17:56:26.698 # Configuration loaded
+1164:M 06 Apr 2026 17:56:26.700 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1164:M 06 Apr 2026 17:56:26.706 * Running mode=standalone, port=11006.
+1164:M 06 Apr 2026 17:56:26.706 # Server initialized
+1164:M 06 Apr 2026 17:56:26.706 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1164:M 06 Apr 2026 17:56:26.706 * Ready to accept connections
+1164:signal-handler (1775479200) Received SIGTERM scheduling shutdown...
+1164:M 06 Apr 2026 18:10:00.593 # User requested shutdown...
+1164:M 06 Apr 2026 18:10:00.594 * Removing the pid file.
+1164:M 06 Apr 2026 18:10:00.595 # Redis is now ready to exit, bye bye...
+6010:C 06 Apr 2026 18:10:46.004 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+6010:C 06 Apr 2026 18:10:46.004 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=6010, just started
+6010:C 06 Apr 2026 18:10:46.004 # Configuration loaded
+6010:M 06 Apr 2026 18:10:46.004 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+6010:M 06 Apr 2026 18:10:46.005 * Running mode=standalone, port=11006.
+6010:M 06 Apr 2026 18:10:46.005 # Server initialized
+6010:M 06 Apr 2026 18:10:46.005 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+6010:M 06 Apr 2026 18:10:46.006 * Ready to accept connections
+6010:signal-handler (1775481270) Received SIGTERM scheduling shutdown...
+6010:M 06 Apr 2026 18:44:30.558 # User requested shutdown...
+6010:M 06 Apr 2026 18:44:30.558 * Removing the pid file.
+6010:M 06 Apr 2026 18:44:30.558 # Redis is now ready to exit, bye bye...
+1186:C 06 Apr 2026 21:23:40.739 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1186:C 06 Apr 2026 21:23:40.739 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1186, just started
+1186:C 06 Apr 2026 21:23:40.739 # Configuration loaded
+1186:M 06 Apr 2026 21:23:40.739 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1186:M 06 Apr 2026 21:23:40.751 * Running mode=standalone, port=11006.
+1186:M 06 Apr 2026 21:23:40.751 # Server initialized
+1186:M 06 Apr 2026 21:23:40.751 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1186:M 06 Apr 2026 21:23:40.752 * Ready to accept connections
+1186:signal-handler (1775497268) Received SIGTERM scheduling shutdown...
+1186:M 06 Apr 2026 23:11:08.912 # User requested shutdown...
+1186:M 06 Apr 2026 23:11:08.912 * Removing the pid file.
+1186:M 06 Apr 2026 23:11:08.914 # Redis is now ready to exit, bye bye...
+1152:C 07 Apr 2026 09:50:37.750 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1152:C 07 Apr 2026 09:50:37.750 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1152, just started
+1152:C 07 Apr 2026 09:50:37.750 # Configuration loaded
+1152:M 07 Apr 2026 09:50:37.750 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1152:M 07 Apr 2026 09:50:37.757 * Running mode=standalone, port=11006.
+1152:M 07 Apr 2026 09:50:37.757 # Server initialized
+1152:M 07 Apr 2026 09:50:37.757 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1152:M 07 Apr 2026 09:50:37.758 * Ready to accept connections
+1152:signal-handler (1775537211) Received SIGTERM scheduling shutdown...
+1152:M 07 Apr 2026 10:16:51.933 # User requested shutdown...
+1152:M 07 Apr 2026 10:16:51.933 * Removing the pid file.
+1152:M 07 Apr 2026 10:16:51.934 # Redis is now ready to exit, bye bye...
+6317:C 07 Apr 2026 10:16:54.812 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+6317:C 07 Apr 2026 10:16:54.812 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=6317, just started
+6317:C 07 Apr 2026 10:16:54.812 # Configuration loaded
+6317:M 07 Apr 2026 10:16:54.813 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+6317:M 07 Apr 2026 10:16:54.813 * Running mode=standalone, port=11006.
+6317:M 07 Apr 2026 10:16:54.813 # Server initialized
+6317:M 07 Apr 2026 10:16:54.813 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+6317:M 07 Apr 2026 10:16:54.814 * Ready to accept connections
+6317:signal-handler (1775543651) Received SIGTERM scheduling shutdown...
+6317:M 07 Apr 2026 12:04:11.529 # User requested shutdown...
+6317:M 07 Apr 2026 12:04:11.529 * Removing the pid file.
+6317:M 07 Apr 2026 12:04:11.529 # Redis is now ready to exit, bye bye...
+9337:C 07 Apr 2026 12:04:13.275 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+9337:C 07 Apr 2026 12:04:13.275 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=9337, just started
+9337:C 07 Apr 2026 12:04:13.275 # Configuration loaded
+9337:M 07 Apr 2026 12:04:13.275 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+9337:M 07 Apr 2026 12:04:13.276 * Running mode=standalone, port=11006.
+9337:M 07 Apr 2026 12:04:13.276 # Server initialized
+9337:M 07 Apr 2026 12:04:13.276 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+9337:M 07 Apr 2026 12:04:13.276 * Ready to accept connections
+9337:signal-handler (1775544967) Received SIGTERM scheduling shutdown...
+9337:M 07 Apr 2026 12:26:07.692 # User requested shutdown...
+9337:M 07 Apr 2026 12:26:07.692 * Removing the pid file.
+9337:M 07 Apr 2026 12:26:07.692 # Redis is now ready to exit, bye bye...
+10800:C 07 Apr 2026 12:26:09.165 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+10800:C 07 Apr 2026 12:26:09.165 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=10800, just started
+10800:C 07 Apr 2026 12:26:09.165 # Configuration loaded
+10800:M 07 Apr 2026 12:26:09.165 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+10800:M 07 Apr 2026 12:26:09.168 * Running mode=standalone, port=11006.
+10800:M 07 Apr 2026 12:26:09.168 # Server initialized
+10800:M 07 Apr 2026 12:26:09.168 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+10800:M 07 Apr 2026 12:26:09.168 * Ready to accept connections
+10800:M 07 Apr 2026 16:51:57.750 # Possible SECURITY ATTACK detected. It looks like somebody is sending POST or Host: commands to Redis. This is likely due to an attacker attempting to use Cross Protocol Scripting to compromise your Redis instance. Connection aborted.
+10800:signal-handler (1775566976) Received SIGTERM scheduling shutdown...
+10800:M 07 Apr 2026 18:32:57.012 # User requested shutdown...
+10800:M 07 Apr 2026 18:32:57.012 * Removing the pid file.
+10800:M 07 Apr 2026 18:32:57.012 # Redis is now ready to exit, bye bye...
+1177:C 08 Apr 2026 09:25:52.759 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1177:C 08 Apr 2026 09:25:52.759 # Redis version=6.0.16, bits=64, commit=00000000, modified=0, pid=1177, just started
+1177:C 08 Apr 2026 09:25:52.759 # Configuration loaded
+1177:M 08 Apr 2026 09:25:52.759 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1177:M 08 Apr 2026 09:25:52.763 * Running mode=standalone, port=11006.
+1177:M 08 Apr 2026 09:25:52.763 # Server initialized
+1177:M 08 Apr 2026 09:25:52.763 # WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1177:M 08 Apr 2026 09:25:52.764 * Ready to accept connections

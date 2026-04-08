@@ -1,0 +1,50 @@
+set -o pipefail; /usr/bin/mariadb-dump --user=erp-15-db --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false erp-15-db | /usr/bin/gzip >> ./erp-site-15/private/backups/20260406_180001-erp-site-15-database.sql.gz
+
+Backup Summary for erp-site-15 at 2026-04-06 18:00:03.430147
+Config  : ./erp-site-15/private/backups/20260406_180001-erp-site-15-site_config_backup.json 107.0B
+Database: ./erp-site-15/private/backups/20260406_180001-erp-site-15-database.sql.gz         786.5KiB
+Backup for Site erp-site-15 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_fc76cb449bf3803d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _fc76cb449bf3803d | /usr/bin/gzip >> ./erp/private/backups/20260407_120001-erp-database.sql.gz
+
+Backup Summary for erp at 2026-04-07 12:00:02.960138
+Config  : ./erp/private/backups/20260407_120001-erp-site_config_backup.json 94.0B
+Database: ./erp/private/backups/20260407_120001-erp-database.sql.gz         771.6KiB
+Backup for Site erp has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_29ab8ca166ac38a2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _29ab8ca166ac38a2 | /usr/bin/gzip >> ./erp-site/private/backups/20260407_120002-erp-site-database.sql.gz
+
+Backup Summary for erp-site at 2026-04-07 12:00:03.913532
+Config  : ./erp-site/private/backups/20260407_120002-erp-site-site_config_backup.json 113.0B
+Database: ./erp-site/private/backups/20260407_120002-erp-site-database.sql.gz         771.4KiB
+Backup for Site erp-site has been successfully completed
+File ./erp-site-15/private/backups/20260406_180001-erp-site-15-site_config_backup.json is recent
+File ./erp-site-15/private/backups/20260406_180001-erp-site-15-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=erp-15-db --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false erp-15-db | /usr/bin/gzip >> ./erp-site-15/private/backups/20260407_120003-erp-site-15-database.sql.gz
+
+Backup Summary for erp-site-15 at 2026-04-07 12:00:04.736095
+Config  : ./erp-site-15/private/backups/20260407_120003-erp-site-15-site_config_backup.json 105.0B
+Database: ./erp-site-15/private/backups/20260407_120003-erp-site-15-database.sql.gz         786.4KiB
+Backup for Site erp-site-15 has been successfully completed
+set -o pipefail; /usr/bin/mariadb-dump --user=_fc76cb449bf3803d --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _fc76cb449bf3803d | /usr/bin/gzip >> ./erp/private/backups/20260407_180001-erp-database.sql.gz
+
+Backup Summary for erp at 2026-04-07 18:00:02.814422
+Config  : ./erp/private/backups/20260407_180001-erp-site_config_backup.json 94.0B
+Database: ./erp/private/backups/20260407_180001-erp-database.sql.gz         771.6KiB
+Backup for Site erp has been successfully completed
+File ./erp-site/private/backups/20260407_120002-erp-site-database.sql.gz is recent
+File ./erp-site/private/backups/20260407_120002-erp-site-site_config_backup.json is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=_29ab8ca166ac38a2 --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false _29ab8ca166ac38a2 | /usr/bin/gzip >> ./erp-site/private/backups/20260407_180002-erp-site-database.sql.gz
+
+Backup Summary for erp-site at 2026-04-07 18:00:03.758000
+Config  : ./erp-site/private/backups/20260407_180002-erp-site-site_config_backup.json 113.0B
+Database: ./erp-site/private/backups/20260407_180002-erp-site-database.sql.gz         771.4KiB
+Backup for Site erp-site has been successfully completed
+File ./erp-site-15/private/backups/20260406_180001-erp-site-15-site_config_backup.json is older than 24 hours
+File ./erp-site-15/private/backups/20260406_180001-erp-site-15-database.sql.gz is older than 24 hours
+File ./erp-site-15/private/backups/20260407_120003-erp-site-15-site_config_backup.json is recent
+File ./erp-site-15/private/backups/20260407_120003-erp-site-15-database.sql.gz is recent
+set -o pipefail; /usr/bin/mariadb-dump --user=erp-15-db --host=127.0.0.1 --port=3306 --password=********** --single-transaction --quick --lock-tables=false erp-15-db | /usr/bin/gzip >> ./erp-site-15/private/backups/20260407_180003-erp-site-15-database.sql.gz
+
+Backup Summary for erp-site-15 at 2026-04-07 18:00:04.609285
+Config  : ./erp-site-15/private/backups/20260407_180003-erp-site-15-site_config_backup.json 105.0B
+Database: ./erp-site-15/private/backups/20260407_180003-erp-site-15-database.sql.gz         786.4KiB
+Backup for Site erp-site-15 has been successfully completed

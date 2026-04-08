@@ -1,0 +1,304 @@
+2026-04-06 14:43:10,642 Worker rq:worker:7a2b518c6b2b45478c1ea8f16e0b409f started with PID 17968, version 1.15.1
+2026-04-06 14:43:10,642 Subscribing to channel rq:pubsub:7a2b518c6b2b45478c1ea8f16e0b409f
+2026-04-06 14:43:10,643 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:long...
+2026-04-06 14:43:10,643 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 14:43:10,644 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 14:43:10,644 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 14:55:09,650 Worker 7a2b518c6b2b45478c1ea8f16e0b409f [PID 17968]: warm shut down requested
+2026-04-06 14:55:09,652 Unsubscribing from channel rq:pubsub:7a2b518c6b2b45478c1ea8f16e0b409f
+2026-04-06 15:00:07,966 Worker rq:worker:eb077761c30d4842981fc5b4009bce95 started with PID 18948, version 1.15.1
+2026-04-06 15:00:07,966 Subscribing to channel rq:pubsub:eb077761c30d4842981fc5b4009bce95
+2026-04-06 15:00:07,967 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:00:07,967 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:00:07,968 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:00:07,979 Worker rq:worker:54dcca27a1634904b870743899bc607e started with PID 18949, version 1.15.1
+2026-04-06 15:00:07,980 Subscribing to channel rq:pubsub:54dcca27a1634904b870743899bc607e
+2026-04-06 15:00:07,980 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:00:07,980 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:00:15,273 Worker eb077761c30d4842981fc5b4009bce95 [PID 18948]: warm shut down requested
+2026-04-06 15:00:15,273 Unsubscribing from channel rq:pubsub:eb077761c30d4842981fc5b4009bce95
+2026-04-06 15:00:15,273 Worker 54dcca27a1634904b870743899bc607e [PID 18949]: warm shut down requested
+2026-04-06 15:00:15,273 Unsubscribing from channel rq:pubsub:54dcca27a1634904b870743899bc607e
+2026-04-06 15:00:19,749 Worker rq:worker:39549e2f06f4483d9730844819c37902 started with PID 19069, version 1.15.1
+2026-04-06 15:00:19,750 Subscribing to channel rq:pubsub:39549e2f06f4483d9730844819c37902
+2026-04-06 15:00:19,759 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:00:19,768 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:00:19,774 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:00:19,775 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:00:20,086 Worker rq:worker:2b502178af3b41a990275aa4b96a484f started with PID 19068, version 1.15.1
+2026-04-06 15:00:20,086 Subscribing to channel rq:pubsub:2b502178af3b41a990275aa4b96a484f
+2026-04-06 15:00:20,086 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:00:26,946 Worker 2b502178af3b41a990275aa4b96a484f [PID 19068]: warm shut down requested
+2026-04-06 15:00:26,949 Worker 39549e2f06f4483d9730844819c37902 [PID 19069]: warm shut down requested
+2026-04-06 15:00:29,735 Worker rq:worker:be3f6f8dc1f34227a4858deb4d8b96bb started with PID 19220, version 1.15.1
+2026-04-06 15:00:29,735 Subscribing to channel rq:pubsub:be3f6f8dc1f34227a4858deb4d8b96bb
+2026-04-06 15:00:29,736 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:00:29,736 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:00:29,737 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:00:29,748 Worker rq:worker:2fb05d25fd434ce28edadd29d695bf7d started with PID 19221, version 1.15.1
+2026-04-06 15:00:29,748 Subscribing to channel rq:pubsub:2fb05d25fd434ce28edadd29d695bf7d
+2026-04-06 15:00:29,749 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:00:29,749 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:05:54,893 Worker 2fb05d25fd434ce28edadd29d695bf7d [PID 19221]: warm shut down requested
+2026-04-06 15:05:54,893 Worker be3f6f8dc1f34227a4858deb4d8b96bb [PID 19220]: warm shut down requested
+2026-04-06 15:05:54,893 Unsubscribing from channel rq:pubsub:2fb05d25fd434ce28edadd29d695bf7d
+2026-04-06 15:05:54,894 Unsubscribing from channel rq:pubsub:be3f6f8dc1f34227a4858deb4d8b96bb
+2026-04-06 15:05:59,339 Worker rq:worker:55fc9c79b9024a408acbac8e1d549e95 started with PID 19575, version 1.15.1
+2026-04-06 15:05:59,339 Subscribing to channel rq:pubsub:55fc9c79b9024a408acbac8e1d549e95
+2026-04-06 15:05:59,340 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:05:59,340 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:05:59,340 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:05:59,484 Worker rq:worker:45e9f488df784ba3a217306921d945f2 started with PID 19576, version 1.15.1
+2026-04-06 15:05:59,484 Subscribing to channel rq:pubsub:45e9f488df784ba3a217306921d945f2
+2026-04-06 15:05:59,485 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:05:59,485 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:06:04,280 Worker 55fc9c79b9024a408acbac8e1d549e95 [PID 19575]: warm shut down requested
+2026-04-06 15:06:04,582 Worker 45e9f488df784ba3a217306921d945f2 [PID 19576]: warm shut down requested
+2026-04-06 15:06:06,995 Worker rq:worker:70c2823bd99b4c11ac594c49b9ac6852 started with PID 19728, version 1.15.1
+2026-04-06 15:06:06,995 Subscribing to channel rq:pubsub:70c2823bd99b4c11ac594c49b9ac6852
+2026-04-06 15:06:06,995 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:06:06,996 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:06:06,996 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:06:07,021 Worker rq:worker:6f9e216d88104144bc296baf688c0ef4 started with PID 19729, version 1.15.1
+2026-04-06 15:06:07,021 Subscribing to channel rq:pubsub:6f9e216d88104144bc296baf688c0ef4
+2026-04-06 15:06:07,021 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:06:07,022 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:14:43,635 Worker 70c2823bd99b4c11ac594c49b9ac6852 [PID 19728]: warm shut down requested
+2026-04-06 15:14:43,827 Worker 6f9e216d88104144bc296baf688c0ef4 [PID 19729]: warm shut down requested
+2026-04-06 15:14:43,918 Unsubscribing from channel rq:pubsub:70c2823bd99b4c11ac594c49b9ac6852
+2026-04-06 15:14:47,077 Worker rq:worker:b0ab00c793e74767a3770002bad89517 started with PID 20414, version 1.15.1
+2026-04-06 15:14:47,077 Subscribing to channel rq:pubsub:b0ab00c793e74767a3770002bad89517
+2026-04-06 15:14:47,078 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:14:47,079 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:14:47,079 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:14:47,090 Worker rq:worker:7c0530b2a7f044ab949c4f6594b8393f started with PID 20423, version 1.15.1
+2026-04-06 15:14:47,090 Subscribing to channel rq:pubsub:7c0530b2a7f044ab949c4f6594b8393f
+2026-04-06 15:14:47,091 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:14:47,091 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:17:06,698 home-erpnext-user-frappe-15:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.search.website_search.build_index_for_all_routes', kwargs={}, method=<function build_index_for_all_routes at 0x79c4563cfbe0>, site='erp-site-15', user='Administrator') (erp-site-15::2078e998-c1bb-48fd-8511-13c3f51a207f)
+Retrieving Routes                   : [=                                       ] 2%
+2026-04-06 15:17:15,356 home-erpnext-user-frappe-15:long: Job OK (erp-site-15::2078e998-c1bb-48fd-8511-13c3f51a207f)
+2026-04-06 15:17:15,356 Result is kept for 600 seconds
+2026-04-06 15:18:00,721 home-erpnext-user-frappe-15:long: frappe.utils.background_jobs.execute_job(event=None, is_async=True, job_name='frappe.search.website_search.build_index_for_all_routes', kwargs={}, method=<function build_index_for_all_routes at 0x753ccd3ebbe0>, site='erp-site-15', user='Administrator') (erp-site-15::66c6a320-0e9e-47b7-9602-8c83c2401c06)
+Retrieving Routes                   : [=                                       ] 2%
+2026-04-06 15:18:09,219 home-erpnext-user-frappe-15:long: Job OK (erp-site-15::66c6a320-0e9e-47b7-9602-8c83c2401c06)
+2026-04-06 15:18:09,219 Result is kept for 600 seconds
+2026-04-06 15:31:02,977 Worker b0ab00c793e74767a3770002bad89517 [PID 20414]: warm shut down requested
+2026-04-06 15:31:02,978 Unsubscribing from channel rq:pubsub:b0ab00c793e74767a3770002bad89517
+2026-04-06 15:31:03,299 Worker 7c0530b2a7f044ab949c4f6594b8393f [PID 20423]: warm shut down requested
+2026-04-06 15:31:06,239 Worker rq:worker:e95320d2e4644982973be322d0d8a2b1 started with PID 22263, version 1.15.1
+2026-04-06 15:31:06,239 Worker rq:worker:c8fe9ab15a6f42c7a3aea84e3f47c79f started with PID 22268, version 1.15.1
+2026-04-06 15:31:06,239 Subscribing to channel rq:pubsub:c8fe9ab15a6f42c7a3aea84e3f47c79f
+2026-04-06 15:31:06,239 Subscribing to channel rq:pubsub:e95320d2e4644982973be322d0d8a2b1
+2026-04-06 15:31:06,240 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:31:06,240 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:31:06,240 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:31:06,240 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:31:06,240 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:36:14,796 Worker e95320d2e4644982973be322d0d8a2b1 [PID 22263]: warm shut down requested
+2026-04-06 15:36:14,796 Worker c8fe9ab15a6f42c7a3aea84e3f47c79f [PID 22268]: warm shut down requested
+2026-04-06 15:36:14,826 Unsubscribing from channel rq:pubsub:c8fe9ab15a6f42c7a3aea84e3f47c79f
+2026-04-06 15:36:14,840 Unsubscribing from channel rq:pubsub:e95320d2e4644982973be322d0d8a2b1
+2026-04-06 15:36:17,875 Worker rq:worker:cd2877cc3a72436fac596b4ef3c85e78 started with PID 22678, version 1.15.1
+2026-04-06 15:36:17,875 Subscribing to channel rq:pubsub:cd2877cc3a72436fac596b4ef3c85e78
+2026-04-06 15:36:17,876 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:36:17,876 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 15:36:17,877 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:36:17,877 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:36:17,932 Worker rq:worker:e6b65ca0b69f495b8d5e9f8974fac8dc started with PID 22677, version 1.15.1
+2026-04-06 15:36:17,932 Subscribing to channel rq:pubsub:e6b65ca0b69f495b8d5e9f8974fac8dc
+2026-04-06 15:36:17,932 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:41:13,774 Worker cd2877cc3a72436fac596b4ef3c85e78 [PID 22678]: warm shut down requested
+2026-04-06 15:41:14,159 Worker e6b65ca0b69f495b8d5e9f8974fac8dc [PID 22677]: warm shut down requested
+2026-04-06 15:41:14,236 Unsubscribing from channel rq:pubsub:cd2877cc3a72436fac596b4ef3c85e78
+2026-04-06 15:41:16,580 Worker rq:worker:725b1bea932f4ec9b6b81d3a6fcde65a started with PID 22915, version 1.15.1
+2026-04-06 15:41:16,580 Subscribing to channel rq:pubsub:725b1bea932f4ec9b6b81d3a6fcde65a
+2026-04-06 15:41:16,581 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 15:41:16,581 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 15:41:16,582 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 15:41:16,648 Worker rq:worker:a917af90855e413b851e9ce86471ac6a started with PID 22920, version 1.15.1
+2026-04-06 15:41:16,648 Subscribing to channel rq:pubsub:a917af90855e413b851e9ce86471ac6a
+2026-04-06 15:41:16,648 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 15:41:16,649 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 16:08:16,761 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 16:08:16,763 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 16:08:16,862 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 16:35:16,971 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 16:35:16,980 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 16:35:17,071 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 17:02:49,595 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 17:02:52,240 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 17:04:04,447 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 17:31:04,654 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 17:31:04,654 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 17:31:04,656 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 17:55:14,547 Worker 725b1bea932f4ec9b6b81d3a6fcde65a [PID 22915]: warm shut down requested
+2026-04-06 17:55:14,550 Worker a917af90855e413b851e9ce86471ac6a [PID 22920]: warm shut down requested
+2026-04-06 17:55:14,554 Unsubscribing from channel rq:pubsub:725b1bea932f4ec9b6b81d3a6fcde65a
+2026-04-06 17:55:14,555 Unsubscribing from channel rq:pubsub:a917af90855e413b851e9ce86471ac6a
+2026-04-06 17:56:28,162 Worker rq:worker:b9e1f30edeff415fb214480a4a36bc3b started with PID 1171, version 1.15.1
+2026-04-06 17:56:28,162 Subscribing to channel rq:pubsub:b9e1f30edeff415fb214480a4a36bc3b
+2026-04-06 17:56:28,163 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 17:56:28,163 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 17:56:28,163 Worker rq:worker:5e29cfcd53564c68a7a3a1067b9e52ed started with PID 1180, version 1.15.1
+2026-04-06 17:56:28,164 Subscribing to channel rq:pubsub:5e29cfcd53564c68a7a3a1067b9e52ed
+2026-04-06 17:56:28,164 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 17:56:28,164 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 17:56:28,165 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 18:09:59,479 Worker 5e29cfcd53564c68a7a3a1067b9e52ed [PID 1180]: warm shut down requested
+2026-04-06 18:09:59,480 Worker b9e1f30edeff415fb214480a4a36bc3b [PID 1171]: warm shut down requested
+2026-04-06 18:09:59,500 Unsubscribing from channel rq:pubsub:b9e1f30edeff415fb214480a4a36bc3b
+2026-04-06 18:09:59,500 Unsubscribing from channel rq:pubsub:5e29cfcd53564c68a7a3a1067b9e52ed
+2026-04-06 18:10:47,052 Worker rq:worker:7420c973e8a94696be5633a6f63dfe21 started with PID 6027, version 1.15.1
+2026-04-06 18:10:47,052 Subscribing to channel rq:pubsub:7420c973e8a94696be5633a6f63dfe21
+2026-04-06 18:10:47,053 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 18:10:47,053 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 18:10:47,054 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 18:10:47,124 Worker rq:worker:65d11a9630d74c389fd63be74d7f708c started with PID 6028, version 1.15.1
+2026-04-06 18:10:47,124 Subscribing to channel rq:pubsub:65d11a9630d74c389fd63be74d7f708c
+2026-04-06 18:10:47,125 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 18:10:47,125 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 18:37:47,206 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 18:37:47,208 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 18:37:47,306 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 18:44:30,136 Worker 7420c973e8a94696be5633a6f63dfe21 [PID 6027]: warm shut down requested
+2026-04-06 18:44:30,136 Worker 65d11a9630d74c389fd63be74d7f708c [PID 6028]: warm shut down requested
+2026-04-06 18:44:30,137 Unsubscribing from channel rq:pubsub:7420c973e8a94696be5633a6f63dfe21
+2026-04-06 18:44:30,137 Unsubscribing from channel rq:pubsub:65d11a9630d74c389fd63be74d7f708c
+2026-04-06 21:23:42,108 Worker rq:worker:5059d371515e4ce7939bc5377dbaf817 started with PID 1209, version 1.15.1
+2026-04-06 21:23:42,108 Subscribing to channel rq:pubsub:5059d371515e4ce7939bc5377dbaf817
+2026-04-06 21:23:42,109 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-06 21:23:42,109 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 21:23:42,110 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 21:23:42,110 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 21:23:42,112 Worker rq:worker:b1f079f8caa34c00b5fc435528d3362c started with PID 1208, version 1.15.1
+2026-04-06 21:23:42,112 Subscribing to channel rq:pubsub:b1f079f8caa34c00b5fc435528d3362c
+2026-04-06 21:23:42,113 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-06 21:50:42,339 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 21:50:42,339 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 21:50:42,340 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 22:17:42,485 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 22:17:42,486 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 22:17:42,487 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 22:44:42,734 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-06 22:44:42,734 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-06 22:44:42,737 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-06 23:11:08,348 Worker 5059d371515e4ce7939bc5377dbaf817 [PID 1209]: warm shut down requested
+2026-04-06 23:11:08,348 Worker b1f079f8caa34c00b5fc435528d3362c [PID 1208]: warm shut down requested
+2026-04-06 23:11:08,349 Unsubscribing from channel rq:pubsub:b1f079f8caa34c00b5fc435528d3362c
+2026-04-06 23:11:08,349 Unsubscribing from channel rq:pubsub:5059d371515e4ce7939bc5377dbaf817
+2026-04-07 09:50:39,110 Worker rq:worker:ff018401f7e74f00909ce59e5b490d86 started with PID 1173, version 1.15.1
+2026-04-07 09:50:39,110 Subscribing to channel rq:pubsub:ff018401f7e74f00909ce59e5b490d86
+2026-04-07 09:50:39,110 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-07 09:50:39,111 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 09:50:39,111 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 09:50:39,112 Worker rq:worker:b49f53dcc4a34ab9bf75e025b3b3fd2d started with PID 1176, version 1.15.1
+2026-04-07 09:50:39,112 Subscribing to channel rq:pubsub:b49f53dcc4a34ab9bf75e025b3b3fd2d
+2026-04-07 09:50:39,113 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-07 09:50:39,113 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 10:16:51,855 Worker ff018401f7e74f00909ce59e5b490d86 [PID 1173]: warm shut down requested
+2026-04-07 10:16:51,856 Worker b49f53dcc4a34ab9bf75e025b3b3fd2d [PID 1176]: warm shut down requested
+2026-04-07 10:16:56,139 Worker rq:worker:cd572927453d4064822e31a518701933 started with PID 6339, version 1.15.1
+2026-04-07 10:16:56,140 Subscribing to channel rq:pubsub:cd572927453d4064822e31a518701933
+2026-04-07 10:16:56,140 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-07 10:16:56,141 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 10:16:56,142 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 10:16:56,144 Worker rq:worker:4d55cfa6cae6417d96e3eec77375ffa0 started with PID 6340, version 1.15.1
+2026-04-07 10:16:56,144 Subscribing to channel rq:pubsub:4d55cfa6cae6417d96e3eec77375ffa0
+2026-04-07 10:16:56,145 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-07 10:16:56,145 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 10:43:56,438 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 10:43:56,438 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 10:43:56,442 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 11:10:56,682 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 11:10:56,682 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 11:10:56,684 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 11:37:56,952 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 11:37:56,953 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 11:37:56,954 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 12:04:11,689 Worker cd572927453d4064822e31a518701933 [PID 6339]: warm shut down requested
+2026-04-07 12:04:11,802 Worker 4d55cfa6cae6417d96e3eec77375ffa0 [PID 6340]: warm shut down requested
+2026-04-07 12:04:14,653 Worker rq:worker:6f4b3942dc6a4d35b29e0f089249678d started with PID 9360, version 1.15.1
+2026-04-07 12:04:14,653 Subscribing to channel rq:pubsub:6f4b3942dc6a4d35b29e0f089249678d
+2026-04-07 12:04:14,654 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-07 12:04:14,654 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 12:04:14,655 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 12:04:14,655 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 12:04:14,660 Worker rq:worker:c17db1b4d73f48559c11f781f29993cf started with PID 9359, version 1.15.1
+2026-04-07 12:04:14,660 Subscribing to channel rq:pubsub:c17db1b4d73f48559c11f781f29993cf
+2026-04-07 12:04:14,660 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-07 12:26:07,631 Worker c17db1b4d73f48559c11f781f29993cf [PID 9359]: warm shut down requested
+2026-04-07 12:26:07,853 Worker 6f4b3942dc6a4d35b29e0f089249678d [PID 9360]: warm shut down requested
+2026-04-07 12:26:10,195 Worker rq:worker:908930de57184125898345139254816d started with PID 10826, version 1.15.1
+2026-04-07 12:26:10,195 Subscribing to channel rq:pubsub:908930de57184125898345139254816d
+2026-04-07 12:26:10,196 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-07 12:26:10,196 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 12:26:10,197 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 12:26:10,266 Worker rq:worker:e7babb987a3d42b592021f9ca8eb65d6 started with PID 10827, version 1.15.1
+2026-04-07 12:26:10,266 Subscribing to channel rq:pubsub:e7babb987a3d42b592021f9ca8eb65d6
+2026-04-07 12:26:10,267 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-07 12:26:10,267 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 12:53:10,372 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 12:53:10,375 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 12:53:10,472 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 13:20:10,605 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 13:20:10,609 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 13:20:10,705 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 14:18:47,996 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 14:18:47,998 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 14:18:47,998 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 14:45:48,233 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 14:45:48,233 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 14:45:48,236 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 15:12:48,442 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 15:12:48,442 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 15:12:48,443 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 15:39:48,722 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 15:39:48,722 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 15:39:48,725 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 16:06:48,840 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 16:06:48,840 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 16:06:48,843 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 16:33:49,103 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 16:33:49,103 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 16:33:49,104 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 17:00:49,264 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 17:00:49,264 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 17:00:49,265 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 17:27:49,495 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 17:27:49,495 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 17:27:49,499 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 17:54:49,746 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 17:54:49,746 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 17:54:49,748 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 18:21:50,034 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-07 18:21:50,034 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-07 18:21:50,036 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-07 18:32:56,478 Worker 908930de57184125898345139254816d [PID 10826]: warm shut down requested
+2026-04-07 18:32:56,479 Unsubscribing from channel rq:pubsub:908930de57184125898345139254816d
+2026-04-07 18:32:56,483 Worker e7babb987a3d42b592021f9ca8eb65d6 [PID 10827]: warm shut down requested
+2026-04-07 18:32:56,485 Unsubscribing from channel rq:pubsub:e7babb987a3d42b592021f9ca8eb65d6
+2026-04-08 09:25:54,101 Worker rq:worker:821a673587064173b6f168c134261b22 started with PID 1196, version 1.15.1
+2026-04-08 09:25:54,102 Subscribing to channel rq:pubsub:821a673587064173b6f168c134261b22
+2026-04-08 09:25:54,102 *** Listening on home-erpnext-user-frappe-15:long, home-erpnext-user-frappe-15:default, home-erpnext-user-frappe-15:short...
+2026-04-08 09:25:54,103 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 09:25:54,104 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-08 09:25:54,104 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 09:25:54,169 Worker rq:worker:4a5fdabfc0fb42888ac4ca0fd2d3ee1a started with PID 1195, version 1.15.1
+2026-04-08 09:25:54,169 Subscribing to channel rq:pubsub:4a5fdabfc0fb42888ac4ca0fd2d3ee1a
+2026-04-08 09:25:54,169 *** Listening on home-erpnext-user-frappe-15:short, home-erpnext-user-frappe-15:default...
+2026-04-08 09:52:54,358 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 09:52:54,380 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-08 09:52:54,378 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 10:19:54,634 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 10:19:54,634 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 10:19:54,636 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-08 10:46:54,873 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 10:46:54,873 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 10:46:54,874 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-08 11:13:55,056 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 11:13:55,056 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 11:13:55,057 Cleaning registries for queue: home-erpnext-user-frappe-15:default
+2026-04-08 11:40:55,158 Cleaning registries for queue: home-erpnext-user-frappe-15:short
+2026-04-08 11:40:55,158 Cleaning registries for queue: home-erpnext-user-frappe-15:long
+2026-04-08 11:40:55,160 Cleaning registries for queue: home-erpnext-user-frappe-15:default

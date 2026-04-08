@@ -1,0 +1,6 @@
+{
+ "db_name": "erp-15-db",
+ "db_password": "ds7NQQTTkcqDHW7S",
+ "db_type": "mariadb",
+ "nginx_port": 80
+}
